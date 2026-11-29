@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework><OutputType>Exe</OutputType><UseWindowsForms>true</UseWindowsForms>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems><GenerateAssemblyInfo>false</GenerateAssemblyInfo><Nullable>disable</Nullable>
+    <AssemblyName>Downloader.Tests</AssemblyName><RuntimeIdentifier>win-x64</RuntimeIdentifier><SelfContained>false</SelfContained><NuGetAudit>false</NuGetAudit>
+    <StartupObject>RoomboxDownloader.Tests</StartupObject><ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="ReplayCore.cs" /><Compile Include="MainForm.cs" /><Compile Include="VersionInfo.cs" />
+    <Compile Include="MainForm.Layout.cs" /><Compile Include="StudioTheme.cs" />
+    <Compile Include="PortableStorage.cs" />
+    <Compile Include="SubtitleBackend.cs" /><Compile Include="MediaTasks.cs" /><Compile Include="QueueModel.cs" /><Compile Include="PreviewForm.cs" /><Compile Include="Tests.cs" />
+  </ItemGroup>
+</Project>

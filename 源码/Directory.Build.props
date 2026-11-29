@@ -1,0 +1,6 @@
+<Project>
+  <PropertyGroup>
+    <!-- Both projects share a source directory and generate separate apphosts. -->
+    <BaseIntermediateOutputPath>obj\$(MSBuildProjectName)\</BaseIntermediateOutputPath>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,22 @@
+# Portable app data and saved lessons
+/data/
+/视频/
+/课程视频/
+/课程字幕/
+/文档/
+/使用说明.md
+/源码/AGENTS.md
+
+# Build outputs and local editor state
+bin/
+obj/
+release/
+.vs/
+*.user
+*.suo
+*.exe
+
+# Downloaded media and partial output
+*.part
+*.mp4
+*.srt
